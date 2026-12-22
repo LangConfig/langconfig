@@ -45,7 +45,7 @@ llama-index-embeddings-huggingface
 llama-index-embeddings-openai
 sentence-transformers==6.0.1  # Supports patched Transformers 5; pinned MiniLM vectors regression-tested
 huggingface-hub==1.30.0
-transformers==5.16.1  # Fixes reported Transformers 4.x advisories
+transformers==5.25.0  # Fixes reported Transformers 4.x advisories
 pgvector
 numpy
 
