@@ -39,7 +39,7 @@
     "html2canvas-oklch": "^1.5.0-alpha.0",
     "jspdf": "^4.2.1",
     "jszip": "^3.10.1",
-    "katex": "^0.16.25",
+    "katex": "^0.18.2",
     "lucide-react": "^0.546.0",
     "marked": "^17.0.0",
     "react": "^19.2.1",
